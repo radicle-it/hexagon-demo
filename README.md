@@ -2,4 +2,4 @@
 
 Prototipo in sviluppo, si gioca nel browser da computer (tastiera o gamepad): **https://radicle-it.github.io/hexagon-demo/**
 
-Questo repository contiene solo la build web pubblicata (versione 31747f4).
+Questo repository contiene solo la build web pubblicata (versione baba94e).
