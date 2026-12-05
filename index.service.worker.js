@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796473257|1370469';
+const CACHE_VERSION = '1796477300|1165251';
 /** @type {string} */
 const CACHE_PREFIX = 'HEXAGON-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
